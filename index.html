@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segment Tree - Estrutura de Dados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Segment Tree (Árvore de Segmentos)</h1>
+
+  <section id="intro">
+    <p>
+      A Segment Tree é uma estrutura de dados que permite consultas e atualizações eficientes em intervalos de um array.
+      Cada nó da árvore representa um segmento (intervalo) e armazena informações agregadas, como soma, mínimo ou máximo.
+    </p>
+  </section>
+
+  <section id="controls">
+    <h2>Construa sua árvore</h2>
+    <label>Array (valores separados por vírgula):</label><br>
+    <input type="text" id="arrayInput" value="1,3,5,7,9,11">
+    <button id="buildBtn">Construir Árvore</button>
+
+    <h3>Operações</h3>
+    <div>
+      <label>Consulta de soma (l, r):</label><br>
+      <input id="lQuery" type="number" value="1"> 
+      <input id="rQuery" type="number" value="4">
+      <button id="queryBtn">Executar Query</button>
+    </div>
+
+    <div>
+      <label>Atualizar intervalo (l, r, +valor):</label><br>
+      <input id="lUpdate" type="number" value="2">
+      <input id="rUpdate" type="number" value="5">
+      <input id="valUpdate" type="number" value="3">
+      <button id="updateBtn">Executar Atualização</button>
+    </div>
+  </section>
+
+  <section id="visualization">
+    <h2>Visualização da Árvore</h2>
+    <svg id="treeSvg" width="100%" height="500"></svg>
+  </section>
+
+  <section id="complexity">
+    <h2>Análise de Complexidade</h2>
+    <ul>
+      <li>Construção: O(n)</li>
+      <li>Consulta (range sum): O(log n)</li>
+      <li>Atualização (range update): O(log n)</li>
+      <li>Memória: O(4n)</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Desenvolvido por Lucas Morais — Estrutura de Dados II</p>
+  </footer>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
